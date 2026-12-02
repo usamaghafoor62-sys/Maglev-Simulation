@@ -1,0 +1,9 @@
+{
+  "criterion": "Fixed PDE residual points plus prescribed IC and BC",
+  "total": 271242.3513993264,
+  "PDE": 47.59260924940099,
+  "initial": 0.2376729274017335,
+  "boundary": 8.111862476603854,
+  "step": 75,
+  "reference_data_used": false
+}

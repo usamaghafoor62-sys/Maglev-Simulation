@@ -1,0 +1,17 @@
+Maglev guideway: post-training comparison for Z(x,t)
+Exact interior values are used for assessment only.
+Undefined statistics (for constant/zero references) are reported as undefined.
+MSE: 1.5947169128e-02
+RMSE: 1.2628210138e-01
+MAE: 1.0640285966e-01
+Maximum_AE: 4.0827119110e-01
+R2_identity: 9.3986332087e-01
+Relative_L2: 2.3913637436e-01
+Pearson_r: 9.8310379982e-01
+R2_fit: 9.6649308121e-01
+regression_slope: 1.0900527832e+00
+regression_intercept: -4.3065492072e-02
+PDE_residual_RMSE: 6.2751601403e-01
+PDE_residual_MaxAbs: 2.6859245756e+00
+IC_MaxAbs: 2.6058584920e-01
+BC_MaxAbs: 5.8866468985e-01
